@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img">
+  <defs>
+    <linearGradient id="b-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a1a3a"/><stop offset=".55" stop-color="#071127"/><stop offset="1" stop-color="#050b19"/></linearGradient>
+    <radialGradient id="b-glow" cx=".28" cy=".18" r=".9"><stop offset="0" stop-color="#3478ff" stop-opacity=".42"/><stop offset=".55" stop-color="#3478ff" stop-opacity=".08"/><stop offset="1" stop-color="#3478ff" stop-opacity="0"/></radialGradient>
+    <radialGradient id="b-tealglow" cx=".82" cy=".86" r=".75"><stop offset="0" stop-color="#61ead9" stop-opacity=".24"/><stop offset="1" stop-color="#61ead9" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="512" height="512" rx="116" fill="url(#b-bg)"/>
+  <rect width="512" height="512" rx="116" fill="url(#b-glow)"/>
+  <rect width="512" height="512" rx="116" fill="url(#b-tealglow)"/>
+  <rect x="10" y="10" width="492" height="492" rx="108" fill="none" stroke="#9fd8ff" stroke-opacity=".14" stroke-width="2"/><g transform="translate(256 258) scale(.88) translate(-256 -256)">
+  <defs>
+    <linearGradient id="b-wing-l" x1="0" y1="0" x2=".8" y2="1"><stop offset="0" stop-color="#f4faff"/><stop offset=".5" stop-color="#a4d4ff"/><stop offset="1" stop-color="#3d7dff"/></linearGradient>
+    <linearGradient id="b-wing-r" x1="1" y1="0" x2=".1" y2="1"><stop offset="0" stop-color="#6e9dff"/><stop offset=".5" stop-color="#3d7cff"/><stop offset="1" stop-color="#63eadb"/></linearGradient>
+    <linearGradient id="b-fold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".65" stop-color="#d8efff"/><stop offset="1" stop-color="#7fb4ff"/></linearGradient>
+    <linearGradient id="b-spark" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#61ead9"/></linearGradient>
+  </defs>
+  <path d="M96 128 H176 L256 346 V430 Z" fill="url(#b-wing-l)"/>
+  <path d="M416 128 H336 L256 346 V430 Z" fill="url(#b-wing-r)"/>
+  <path d="M176 128 H336 L256 346 Z" fill="url(#b-fold)"/>
+  <path d="M176 128 L256 346 L256 430 Z" fill="#061027" opacity=".10"/>
+  <path d="M336 128 L256 346 L256 430 Z" fill="#061027" opacity=".16"/>
+  <path d="M96 128 H176 L256 346 H256 Z" fill="#ffffff" opacity=".16"/>
+  <!-- clarity spark -->
+  <path d="M410 78 C414 96 420 102 438 106 C420 110 414 116 410 134 C406 116 400 110 382 106 C400 102 406 96 410 78 Z" fill="url(#b-spark)"/></g>
+</svg>
